@@ -1,4 +1,4 @@
-# Copyright (C) 2018-2020 The LineageOS Project
+# Copyright (C) 2018-2026 The LineageOS Project
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -18,6 +18,83 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/sony/voyager
 
 PRODUCT_COPY_FILES += \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fs_empty.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fs_empty.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_a1_austria_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_a1_austria_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_airtel_in_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_airtel_in_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_ais_th_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_ais_th_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_asiapacific_tw_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_asiapacific_tw_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_att_us_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_att_us_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_beeline_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_beeline_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_beeline_ru_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_beeline_ru_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_cellc_za_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_cellc_za_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_china_mobile_cn_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_china_mobile_cn_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_china_mobile_hk_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_china_mobile_hk_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_china_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_china_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_cht_tw_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_cht_tw_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_csl_hk_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_csl_hk_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_ctm_mo_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_ctm_mo_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_digi_romania_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_digi_romania_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_dna_finland_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_dna_finland_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_dtac_th_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_dtac_th_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_du_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_du_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_elisa_finland_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_elisa_finland_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_emt_estonia_volte_vilte_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_emt_estonia_volte_vilte_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_etisalat_ae_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_etisalat_ae_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_fareastone_tw_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_fareastone_tw_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_gteb_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_gteb_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_hutch_denmark_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_hutch_denmark_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_hutch_hk_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_hutch_hk_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_hutch_sweden_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_hutch_sweden_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_ir51_ir92_ims_gte_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_ir51_ir92_ims_gte_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_ir51_ir92_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_ir51_ir92_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_kpn_netherlands_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_kpn_netherlands_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_m1_sg_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_m1_sg_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_megafon_ru_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_megafon_ru_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_mtn_za_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_mtn_za_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_mts_ru_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_mts_ru_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_optus_au_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_optus_au_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_pccw_hk_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_pccw_hk_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_proximus_belgium_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_proximus_belgium_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_reliance_com_in_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_reliance_com_in_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_reliance_jio_in_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_reliance_jio_in_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_sfr_france_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_sfr_france_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_singtel_sg_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_singtel_sg_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_smartone_hk_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_smartone_hk_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_starhub_sg_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_starhub_sg_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_stc_sa_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_stc_sa_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_sunrise_switzerland_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_sunrise_switzerland_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_swisscom_switzerland_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_swisscom_switzerland_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_tdc_denmark_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_tdc_denmark_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_tele2_netherlands_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_tele2_netherlands_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_tele2_ru_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_tele2_ru_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_tele2_sweden_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_tele2_sweden_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telefonica_germany_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telefonica_germany_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telekom_germany_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telekom_germany_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telekom_netherlands_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telekom_netherlands_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telenor_denmark_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telenor_denmark_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telenor_norway_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telenor_norway_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telenor_sweden_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telenor_sweden_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telia_lithuania_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telia_lithuania_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telia_norway_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telia_norway_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telia_sweden_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telia_sweden_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telkom_za_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telkom_za_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_telstra_au_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_telstra_au_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_tmobile_us_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_tmobile_us_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_truemove_th_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_truemove_th_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_tstar_tw_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_tstar_tw_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_twm_tw_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_twm_tw_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_verizon_us_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_verizon_us_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_vha_au_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_vha_au_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_viettel_vn_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_viettel_vn_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_vodafone_germany_pp_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_vodafone_germany_pp_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_vodafone_germany_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_vodafone_germany_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_vodafone_in_ims_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_vodafone_in_ims_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/customization/modem/amss_fsg_voyager_dsds_vodafone_netherlands_volte_vowifi_tar.mbn:$(TARGET_COPY_OUT_SYSTEM)/etc/customization/modem/amss_fsg_voyager_dsds_vodafone_netherlands_volte_vowifi_tar.mbn \
+    vendor/sony/voyager/proprietary/etc/permissions/com.sonymobile.camera.addon.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sonymobile.camera.addon.xml \
+    vendor/sony/voyager/proprietary/etc/permissions/com.sonymobile.miscta.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/com.sonymobile.miscta.xml \
+    vendor/sony/voyager/proprietary/framework/com.sonymobile.camera.addon_impl.jar:$(TARGET_COPY_OUT_SYSTEM)/framework/com.sonymobile.camera.addon_impl.jar \
+    vendor/sony/voyager/proprietary/framework/com.sonymobile.miscta_impl.jar:$(TARGET_COPY_OUT_SYSTEM)/framework/com.sonymobile.miscta_impl.jar \
     vendor/sony/voyager/proprietary/vendor/bin/cnss-daemon:$(TARGET_COPY_OUT_VENDOR)/bin/cnss-daemon \
     vendor/sony/voyager/proprietary/vendor/bin/hw/android.hardware.keymaster@3.0-service-qti:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.keymaster@3.0-service-qti \
     vendor/sony/voyager/proprietary/vendor/bin/hw/vendor.semc.hardware.secd@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.semc.hardware.secd@1.0-service \
@@ -327,3 +404,14 @@ PRODUCT_COPY_FILES += \
     vendor/sony/voyager/proprietary/vendor/lib64/libkeymasterutils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libkeymasterutils.so \
     vendor/sony/voyager/proprietary/vendor/lib64/libsuntory.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libsuntory.so \
     vendor/sony/voyager/proprietary/vendor/lib64/vendor.somc.hardware.security.secd@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.somc.hardware.security.secd@1.0.so
+
+PRODUCT_PACKAGES += \
+    CameraAddonPermission \
+    CameraCommonPermission \
+    CameraExtensionPermission-release \
+    ArtFilterCamera-xxhdpi-release \
+    CameraCommon \
+    CameraPanorama-release \
+    SemcCameraUI-odm-xxhdpi-release \
+    SomcMovieCreator-release \
+    SoundPhotoCamera-xxhdpi-release
